@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    generate-unique-name: false
+    name: tacocloud
+server:
+  port: 8443
+  ssl:
+    key-store: file:///D:/projectwm/spring6/spring06/mykeys.jks
+    key-store-password: 123456
+    key-password: 123456
+
+
+logging:
+  level:
+    root: INFO
+    org:
+      springframework:
+        security: DEBUG
+---
+spring:
+  profiles: prod
+taco:
+  order:
+    size: 6
+
